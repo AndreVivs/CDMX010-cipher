@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/styles/style.css" />
+    <title>WELCOME TO MYSTERY PARTY</title>
+  </head>
+  <body>
+    <header class="title">
+      <h1>WELCOME TO MYSTERY PARTY</h1>
+      <img
+        class="bill"
+        src="assets/img/cipherwelcome.gif"
+        alt="Changing myself"
+        id="send"
+      />
+    </header>
+    <nav>
+      <button type="button" class="nav-button">Encode</button>
+      <button type="button" class="nav-button">Decode</button>
+      <button type="button" class="nav-button" onclick="cambiarModo()">
+        Cambiar de Estilo
+      </button>
+    </nav>
+
+    <!--Encode section-->
+    <h2 class="encode-and-decode-title">Encode</h2>
+
+    <section class="div-section">
+      <div>
+        <input
+          type="number"
+          id="num"
+          step="1"
+          placeholder="Encode Number"
+        />
+
+        <textarea
+          type="text"
+          id="txtToCode"
+          rows="4"
+          cols="50"
+          placeholder="Text To Decode"
+        >
+        </textarea>
+      </div>
+
+      <div>
+        <img
+          class="stan"
+          id="cif"
+          src="assets/img/stan.gif"
+          alt="Changing myself"
+        />
+      </div>
+
+      <!--text encripted-->
+    </section>
+
+    <!--Decode section-->
+    <h2 class="encode-and-decode-title">Decode</h2>
+
+    <section class="div-section">
+      <div>
+        <input
+          type="number"
+          id="partnum"
+          step="1"
+          placeholder="Decode Number"
+        />
+
+        <textarea
+          id="partnerTxt"
+          name="text"
+          rows="4"
+          cols="50"
+          placeholder="Text To Decode"
+        ></textarea>
+      </div>
+
+      <div>
+        <img
+          class="oficialmente"
+          id="decode"
+          src="assets/img/oficialmente.gif"
+        />
+      </div>
+    </section>
+
+    <div id="cont6"></div>
+    <div id="cont7"></div>
+
+    <div id="cont10">
+      <img
+        class="bye"
+        id="close"
+        src="assets/img/cipher_power.jpg"
+        width="220"
+        height="200"
+      />
+    </div>
+
+    <div id="cont8" class="yaay"></div>
+    <div id="cont9" class="yaay"></div>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
